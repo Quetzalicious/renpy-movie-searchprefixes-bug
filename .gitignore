@@ -1,0 +1,7 @@
+mve/game/cache/
+mve/game/saves/
+mve/game/*.rpyc
+mve/*.keystore
+mve/android.json
+apks/
+*.log
